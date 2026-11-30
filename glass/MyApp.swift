@@ -9,6 +9,6 @@ struct GlassApp: App {
         }
         .windowStyle(.hiddenTitleBar)
         .windowBackgroundDragBehavior(.enabled)
-        .defaultSize(width: 500, height: 350)
+        .defaultSize(width: 650, height: 450)
     }
 }
